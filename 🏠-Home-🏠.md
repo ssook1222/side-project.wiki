@@ -2,5 +2,6 @@
 
 ---
 
-
+### → Our Ground Rule !!!
+[확인하러 이동](https://github.com/ssook1222/side-project.wiki.git)
 
